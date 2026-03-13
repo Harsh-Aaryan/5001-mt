@@ -1,0 +1,6 @@
+ollama:
+  base_url: http://localhost:11434
+  chat_model: llama3.1:8b
+  embed_model: nomic-embed-text
+pipeline:
+  max_reflection_loops: 2

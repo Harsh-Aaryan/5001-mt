@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment files and secrets
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+
+# API keys, credentials, and secret material
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+id_rsa
+id_rsa.pub
+secrets.*
+secret.*
+credentials.*
+
+# Common local config files that may contain secrets
+*.local
+*.private
+
+# Editor and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env.example
+2501.09136v1.pdf
+ins.json

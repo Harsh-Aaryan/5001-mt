@@ -1,0 +1,9 @@
+retrieval:
+  top_k_per_query: 3
+  chunk_size: 1200
+  chunk_overlap: 150
+sources:
+  default_priority:
+    - vector_db
+    - arxiv
+    - web

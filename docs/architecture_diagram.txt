@@ -1,0 +1,17 @@
+Agentic Research RAG architecture (text diagram)
+
+User Query
+  -> Query Planner Agent
+     -> Retrieval Agent (vector search over indexed docs)
+     -> Tool Agent (ArXiv API, Web search API)
+  -> Synthesis Agent (grounded answer + citations)
+  -> Critic/Reflection Agent
+     -> if insufficient evidence: loop to planner/retrieval/tool
+     -> else: final answer
+
+Shared memory:
+- query plan
+- retrieved chunks
+- tool outputs
+- draft answer
+- reflection feedback
